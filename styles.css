@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+.hero {
+    background: linear-gradient(#000a, #000a), url('https://picsum.photos/seed/tech/1600/900');
+    background-size: cover;
+    padding: 100px;
+    text-align: center;
+    color: white;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #00aaff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.servicios {
+    padding: 60px 20px;
+    text-align: center;
+}
+.grid {
+    display: grid;
+    margin-top: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.card {
+    padding: 40px;
+    background: #f3f3f3;
+    border-radius: 12px;
+    font-weight: bold;
+}
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+}
